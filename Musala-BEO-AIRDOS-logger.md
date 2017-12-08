@@ -15,6 +15,8 @@ Cloned git@github.com:ODZ-UJF-AV-CR/moussala.git.
 
 Added odroid to sudoers.
 
+Created SSH account - moussala@space.astro.cz .
+
 Added odroid to dialout group, so it can access serial ports.
 > usermod odroid -G dialout
 
