@@ -10,12 +10,12 @@ Runs at 147.231.24.73.
 Created user odroid. 
 
 Add write-enabled SSH deploy key.
+Created SSH account - moussala@space.astro.cz .
+
 
 Cloned git@github.com:ODZ-UJF-AV-CR/moussala.git.
 
 Added odroid to sudoers.
-
-Created SSH account - moussala@space.astro.cz .
 
 Added odroid to dialout group, so it can access serial ports.
 > usermod odroid -G dialout
