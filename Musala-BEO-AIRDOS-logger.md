@@ -12,3 +12,5 @@ Added odroid to sudoers.
 
 Added odroid to dialout group, so it can access serial ports.
 > usermod odroid -G dialout
+
+Verified by attaching GPS and reading from the port. 
