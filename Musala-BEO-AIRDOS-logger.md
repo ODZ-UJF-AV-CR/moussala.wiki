@@ -10,6 +10,7 @@ Runs at 147.231.24.73.
 Created user odroid. 
 
 Add write-enabled SSH deploy key.
+
 Created SSH account - moussala@space.astro.cz .
 
 
