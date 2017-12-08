@@ -2,6 +2,6 @@
 Runs at 147.231.24.73.
 
 # Install log
-Created user odroid. 
-Add write-enabled SSH deploy key.
-Cloned git@github.com:ODZ-UJF-AV-CR/moussala.git.
+1. Created user odroid. 
+1. Add write-enabled SSH deploy key.
+1. Cloned git@github.com:ODZ-UJF-AV-CR/moussala.git.
