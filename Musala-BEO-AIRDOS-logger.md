@@ -11,8 +11,7 @@ Created user odroid.
 
 Add write-enabled SSH deploy key.
 
-Created SSH account - moussala@space.astro.cz .
-
+Created target storage SSH account - moussala@space.astro.cz .
 
 Cloned git@github.com:ODZ-UJF-AV-CR/moussala.git.
 
@@ -22,3 +21,6 @@ Added odroid to dialout group, so it can access serial ports.
 > usermod odroid -G dialout
 
 Verified by attaching GPS and reading from the port. 
+
+Enabled unattended-upgrades for security updates.
+
