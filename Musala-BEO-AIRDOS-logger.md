@@ -3,13 +3,12 @@ Runs at 147.231.24.73.
 
 # Todo:
 * Station monitor.
-* Upravit do mussaly mrakomer.py
-* Zajistit, ze se prvni a druhy airdos chytaji porad na stejny port
-* Nastavit NTP klient
 * Pamatuje si C1 cas? Jestli ne, mame tu CR, co to zalohuje?
 * Aby fungovalo i2c, asi bude treba zkompilovat tu novou verzi, viz [Installog](https://github.com/ODZ-UJF-AV-CR/balon/wiki/Install-log-(F%C3%ADk-2))
+* Zkusit s odpojenou siti, jak probehne startup a ze se spravne nasypou data na Space.
 
 # Install log
+## System setup
 Created user odroid. 
 
 Add write-enabled SSH deploy key.
@@ -27,7 +26,9 @@ Verified by attaching GPS and reading from the port.
 
 Enabled unattended-upgrades for security updates.
 
-## Adapted Mrakomer.py for AIRDOS detectors
+Installed ntpdate and ntpd. Checked that with network connectivity the time is correctly assigned after reboot.
+
+## Adapted Mrakomer.py for AIRDOS detectors and ensure fixed port assignment
 
 Mrakomer skript queried the i2c sensors plus was reading from serial. Since we want multiple devices, I've separated this to three scripts - two for each of the AIRDOS devices, one for altimet.
 
