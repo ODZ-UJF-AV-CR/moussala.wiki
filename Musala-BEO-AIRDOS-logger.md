@@ -6,6 +6,7 @@ Runs at 147.231.24.73.
 * Upravit do mussaly mrakomer.py
 * Zajistit, ze se prvni a druhy airdos chytaji porad na stejny port
 * Nastavit NTP klient
+* Pamatuje si C1 cas? Jestli ne, mame tu CR, co to zalohuje?
 
 # Install log
 Created user odroid. 
