@@ -7,6 +7,7 @@ Runs at 147.231.24.73.
 * Zajistit, ze se prvni a druhy airdos chytaji porad na stejny port
 * Nastavit NTP klient
 * Pamatuje si C1 cas? Jestli ne, mame tu CR, co to zalohuje?
+* Aby fungovalo i2c, asi bude treba zkompilovat tu novou verzi, viz [Installog](https://github.com/ODZ-UJF-AV-CR/balon/wiki/Install-log-(F%C3%ADk-2))
 
 # Install log
 Created user odroid. 
@@ -26,3 +27,13 @@ Verified by attaching GPS and reading from the port.
 
 Enabled unattended-upgrades for security updates.
 
+## Adapted Mrakomer.py for AIRDOS detectors
+
+Mrakomer skript queried the i2c sensors plus was reading from serial. Since we want multiple devices, I've separated this to three scripts - two for each of the AIRDOS devices, one for altimet.
+
+The 5 sec timeout needs to be longer than readout frequency for AIRDOS, I've changed that to 25 s.
+
+Each AIRDOS device uses USB to UART converter with specific serial number, this can be used to identify them.
+Therefore, instead of '/dev/ttyUSB0' we are using '/dev/serial/by-id/usb-FTDI_FT232R_USB_UART_A9GZB15L-if00-port0'
+
+I've started the airdos1 and airdos2 scripts in screen, do screen -r to see output (nothing) or cat the data from ~/data/ files.
