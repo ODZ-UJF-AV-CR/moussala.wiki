@@ -4,6 +4,7 @@ Runs at 147.231.24.73.
 # Todo:
 * Station monitor.
 * Upravit do mussaly mrakomer.py
+* Zajistit, ze se prvni a druhy airdos chytaji porad na stejny port
 * Nastavit NTP klient
 
 # Install log
