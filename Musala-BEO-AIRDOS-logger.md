@@ -1,5 +1,5 @@
 # Status:
-Runs at 147.231.24.73.
+Runs at 195.96.235.19:4081.
 
 # Todo:
 * Aby fungovalo i2c, asi bude treba zkompilovat tu novou verzi, viz [Installog](https://github.com/ODZ-UJF-AV-CR/balon/wiki/Install-log-(F%C3%ADk-2))
